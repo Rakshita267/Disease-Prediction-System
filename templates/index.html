@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disease Prediction | Healthcare Analytics</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body><nav><a class="brand" href="/">Health Analytics</a><div><a href="/">Home</a><a href="/analytics">Analytics</a></div></nav>
+<main class="container"><section class="hero"><p class="eyebrow">MACHINE LEARNING • HEALTHCARE ANALYTICS</p><h1>Educational Disease Pattern Prediction</h1>
+<p>Explore how patient-related features can be processed by a machine-learning classification model.</p>
+<div class="notice"><strong>Educational demo only:</strong> This app uses synthetic data and cannot diagnose disease or guide medical decisions.</div></section>
+<form class="panel" method="post" action="/predict"><h2>Enter sample details</h2>
+<div class="grid">
+<label>Age <input type="number" name="Age" min="1" max="120" value="25" required></label>
+<label>Gender <select name="Gender"><option>Female</option><option>Male</option><option>Other</option></select></label>
+<label>Blood pressure (sample value) <input type="number" name="Blood_Pressure" min="50" max="250" value="120" required></label>
+<label>Glucose / sugar level (sample value) <input type="number" step="0.1" name="Sugar_Level" min="30" max="500" value="100" required></label>
+<label>Cholesterol (sample value) <input type="number" step="0.1" name="Cholesterol" min="50" max="500" value="180" required></label>
+</div><h3>Choose sample symptom indicators</h3><div class="checks">
+{% for item in ["Fever","Cough","Headache","Fatigue","Sore_Throat","Sneezing","Nausea","Body_Pain"] %}
+<label class="check"><input type="checkbox" name="{{ item }}" value="1"> {{ item.replace("_"," ") }}</label>
+{% endfor %}</div><button type="submit">Run educational prediction</button>
+<p class="small">Use fictional/sample values only. Do not enter real patient-identifying information.</p></form></main></body></html>

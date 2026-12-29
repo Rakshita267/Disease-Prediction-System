@@ -1,0 +1,200 @@
+{
+  "best_model": "Logistic Regression",
+  "best_accuracy": 0.9,
+  "dataset_rows": 600,
+  "note": "Metrics are from a synthetic educational dataset and have no clinical meaning.",
+  "models": {
+    "Random Forest": {
+      "accuracy": 0.8917,
+      "classification_report": {
+        "Demo: Allergy-like pattern": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8695652173913043,
+          "support": 24.0
+        },
+        "Demo: Cold-like pattern": {
+          "precision": 0.8461538461538461,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.88,
+          "support": 24.0
+        },
+        "Demo: Flu-like pattern": {
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9787234042553191,
+          "support": 24.0
+        },
+        "Demo: Migraine-like pattern": {
+          "precision": 0.9523809523809523,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8888888888888888,
+          "support": 24.0
+        },
+        "Demo: Stomach-upset pattern": {
+          "precision": 0.7857142857142857,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.8461538461538461,
+          "support": 24.0
+        },
+        "accuracy": 0.8916666666666667,
+        "macro avg": {
+          "precision": 0.8986679986679986,
+          "recall": 0.8916666666666668,
+          "f1-score": 0.8926662713378717,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.8986679986679985,
+          "recall": 0.8916666666666667,
+          "f1-score": 0.8926662713378716,
+          "support": 120.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.8167,
+      "classification_report": {
+        "Demo: Allergy-like pattern": {
+          "precision": 0.7692307692307693,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8,
+          "support": 24.0
+        },
+        "Demo: Cold-like pattern": {
+          "precision": 0.8076923076923077,
+          "recall": 0.875,
+          "f1-score": 0.84,
+          "support": 24.0
+        },
+        "Demo: Flu-like pattern": {
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9787234042553191,
+          "support": 24.0
+        },
+        "Demo: Migraine-like pattern": {
+          "precision": 0.7727272727272727,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.7391304347826086,
+          "support": 24.0
+        },
+        "Demo: Stomach-upset pattern": {
+          "precision": 0.7391304347826086,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.723404255319149,
+          "support": 24.0
+        },
+        "accuracy": 0.8166666666666667,
+        "macro avg": {
+          "precision": 0.8177561568865916,
+          "recall": 0.8166666666666668,
+          "f1-score": 0.8162516188714154,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.8177561568865918,
+          "recall": 0.8166666666666667,
+          "f1-score": 0.8162516188714155,
+          "support": 120.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9,
+      "classification_report": {
+        "Demo: Allergy-like pattern": {
+          "precision": 0.9545454545454546,
+          "recall": 0.875,
+          "f1-score": 0.9130434782608695,
+          "support": 24.0
+        },
+        "Demo: Cold-like pattern": {
+          "precision": 0.8846153846153846,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.92,
+          "support": 24.0
+        },
+        "Demo: Flu-like pattern": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9583333333333334,
+          "support": 24.0
+        },
+        "Demo: Migraine-like pattern": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8695652173913043,
+          "support": 24.0
+        },
+        "Demo: Stomach-upset pattern": {
+          "precision": 0.8076923076923077,
+          "recall": 0.875,
+          "f1-score": 0.84,
+          "support": 24.0
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+          "precision": 0.9028554778554779,
+          "recall": 0.9,
+          "f1-score": 0.9001884057971015,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9028554778554778,
+          "recall": 0.9,
+          "f1-score": 0.9001884057971014,
+          "support": 120.0
+        }
+      }
+    },
+    "Naive Bayes": {
+      "accuracy": 0.85,
+      "classification_report": {
+        "Demo: Allergy-like pattern": {
+          "precision": 0.8695652173913043,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.851063829787234,
+          "support": 24.0
+        },
+        "Demo: Cold-like pattern": {
+          "precision": 0.88,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.8979591836734694,
+          "support": 24.0
+        },
+        "Demo: Flu-like pattern": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9166666666666666,
+          "support": 24.0
+        },
+        "Demo: Migraine-like pattern": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 24.0
+        },
+        "Demo: Stomach-upset pattern": {
+          "precision": 0.7407407407407407,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7843137254901961,
+          "support": 24.0
+        },
+        "accuracy": 0.85,
+        "macro avg": {
+          "precision": 0.8528230963883138,
+          "recall": 0.85,
+          "f1-score": 0.8500006811235131,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.8528230963883137,
+          "recall": 0.85,
+          "f1-score": 0.8500006811235132,
+          "support": 120.0
+        }
+      }
+    }
+  }
+}
